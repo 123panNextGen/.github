@@ -15,14 +15,11 @@
 
 ### 项目列表&快速链接
 
-|项目名称|Releases|Issues|PR|Discussions|
-|---|---|---|---|---|
-|<a href="https://github.com/123panNextGen/123pan">123pan</a>|[Releases](https://github.com/123panNextGen/123pan/releases)|[Issues](https://github.com/123panNextGen/123pan/issues)|[PR](https://github.com/123panNextGen/123pan/pulls)|[discussions](https://github.com/123panNextGen/123pan/discussions)|
-
 #### 废弃/停止维护的项目
 以下项目由于种种原因，将不再继续维护。
 - [123pan-cli](https://github.com/123panNextGen/123pan-cli)
 - [pan123next](https://github.com/123panNextGen/pan123next)
+- [123pan](https://github.com/123panNextGen/123pan)
 
 ## 交流&社区
 - [Github Discussions](https://github.com/orgs/123panNextGen/discussions)
